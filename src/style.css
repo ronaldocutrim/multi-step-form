@@ -1,21 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap");
+
 @import "tailwindcss";
 
 @theme {
-  --breakpoint-mobile: 375px;
-  --breakpoint-desktop: 1440px;
+  /* Spacing */
+  --spacing-0: 0px;
+  --spacing-100: 8px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-700: 56px;
 
-  --color-primary-blue-950: hsl(213 96% 18%);
-  --color-primary-purple-600: hsl(243 100% 62%);
-  --color-primary-blue-300: hsl(228 100% 84%);
-  --color-primary-blue-200: hsl(206 94% 87%);
-  --color-primary-red-500: hsl(354 84% 57%);
+  /* Fonts */
+  --font-ubuntu: "Ubuntu", system-ui, sans-serif;
+  --font-sans: var(--font-ubuntu);
 
-  --color-neutral-grey-500: hsl(231 11% 63%);
-  --color-neutral-purple-200: hsl(229 24% 87%);
-  --color-neutral-blue-100: hsl(218 100% 97%);
-  --color-neutral-blue-50: hsl(231 100% 99%);
-  --color-neutral-white: hsl(0 0% 100%);
+  /* Font sizes */
+  --text-preset-2: 24px;
+  --text-preset-3: 16px;
+  --text-preset-4: 14px;
+  --text-preset-5: 12px;
 
-  --font-sans: "Ubuntu", system-ui, sans-serif;
-  --text-base: 16px;
+  /* Line heights */
+  --leading-120: 1.2;
+  --leading-150: 1.5;
+
+  /* Tracking */
+  --tracking-1: 1px;
+
+  /* Breakpoints (mapear para nomes esperados) */
+  --breakpoint-sm: 375px;
+  --breakpoint-xl: 1440px;
+
+  /* Colors (PREFIXO OBRIGATÓRIO) */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-grey-500: #9699aa;
+
+  --color-orange-300: #ffa77e;
+
+  --color-red-500: #ee374a;
+  --color-red-450: #e96170;
+  --color-red-400: #f9818e;
+
+  --color-purple-600: #483eff;
+  --color-purple-500: #6259ff;
+  --color-purple-400: #928cff;
+  --color-purple-200: #d6d9e6;
+
+  --color-blue-950: #022959;
+  --color-blue-700: #164a8a;
+  --color-blue-300: #abbcff;
+  --color-blue-200: #bee2fd;
+  --color-blue-50: #eff5ff;
+}
+
+@layer components {
+  .text-preset-2 {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-2);
+    line-height: var(--leading-120);
+    font-weight: 700;
+  }
+
+  .text-preset-3-medium {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-3);
+    line-height: var(--leading-120);
+    font-weight: 500;
+  }
+
+  .text-preset-3-regular {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-3);
+    line-height: var(--leading-150);
+    font-weight: 400;
+  }
+
+  .text-preset-4-bold {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-4);
+    line-height: var(--leading-120);
+    letter-spacing: var(--tracking-1);
+    font-weight: 700;
+  }
+
+  .text-preset-4-medium {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-4);
+    line-height: var(--leading-150);
+    font-weight: 500;
+  }
+
+  .text-preset-4-regular {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-4);
+    line-height: var(--leading-120);
+    font-weight: 400;
+  }
+
+  .text-preset-5 {
+    font-family: var(--font-ubuntu);
+    font-size: var(--text-preset-5);
+    line-height: var(--leading-120);
+    font-weight: 400;
+  }
 }
